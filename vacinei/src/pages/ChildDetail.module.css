@@ -1,0 +1,237 @@
+.page { min-height: 100vh; background: #faf7f4; }
+
+.main {
+  padding: 76px 16px 100px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.notFound {
+  padding: 40px;
+  text-align: center;
+  color: #888;
+}
+
+.profileCard {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+  border: 1.5px solid #f0ebe4;
+}
+
+.profileInfo { flex: 1; }
+.profileName { font-size: 20px; font-weight: 800; color: #473C33; }
+.profileAge { font-size: 13px; color: #888; margin-top: 3px; }
+.profileBlood { font-size: 13px; color: #666; margin-top: 4px; }
+
+.statusStrip {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.statPill {
+  flex: 1;
+  min-width: 70px;
+  background: #fff;
+  border: 1.5px solid #f0ebe4;
+  border-radius: 12px;
+  padding: 10px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  cursor: pointer;
+  font-size: 11px;
+  color: #888;
+  font-weight: 500;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.statPill:hover { border-color: #FDA769; }
+.statPill.active { background: #fff8f4; border-color: #FDA769; }
+
+.pillNum {
+  font-size: 18px;
+  font-weight: 800;
+  color: #473C33;
+}
+
+.campaignBox {
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.campaignRow {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  background: #fffbf0;
+  border-left: 4px solid #FEC868;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 13px;
+  color: #473C33;
+  text-decoration: none;
+}
+
+.campaignRow span { color: #888; font-size: 12px; }
+
+.vaccineList { display: flex; flex-direction: column; gap: 8px; }
+
+.vaccineCard {
+  background: #fff;
+  border-radius: 12px;
+  border: 1.5px solid #f0ebe4;
+  overflow: hidden;
+}
+
+.border_done { border-left: 4px solid #ABC270; }
+.border_overdue { border-left: 4px solid #FDA769; }
+.border_upcoming { border-left: 4px solid #FEC868; }
+
+.vaccineHeader {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+}
+
+.vaccineHeader:hover { background: #faf7f4; }
+
+.vaccineIcon { flex-shrink: 0; }
+
+.vaccineMeta { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+
+.vaccineName { font-size: 14px; font-weight: 700; color: #473C33; }
+.vaccineSubtitle { font-size: 12px; color: #888; }
+
+.doseList { padding: 0 14px 14px; }
+
+.vaccineDesc {
+  font-size: 13px;
+  color: #666;
+  margin: 0 0 12px;
+  padding: 10px;
+  background: #faf7f4;
+  border-radius: 8px;
+  line-height: 1.5;
+}
+
+.doseRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid #f5f0ea;
+}
+
+.doseRow:last-child { border-bottom: none; }
+
+.doseDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dose_done .doseDot { background: #ABC270; }
+.dose_overdue .doseDot { background: #FDA769; }
+.dose_upcoming .doseDot { background: #FEC868; }
+
+.doseInfo { flex: 1; }
+.doseLabel { font-size: 13px; font-weight: 600; color: #473C33; display: block; }
+.doseDate { font-size: 12px; color: #888; }
+.dose_overdue .doseDate { color: #c0632a; font-weight: 600; }
+
+.removeRecord, .addRecord {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  color: #aaa;
+  transition: color 0.15s, background 0.15s;
+}
+
+.removeRecord:hover { color: #e55; background: #fff0f0; }
+.addRecord { color: #ABC270; border: 1.5px solid #ABC270; }
+.addRecord:hover { background: #f0f7e8; }
+
+.noResults { text-align: center; padding: 24px; color: #aaa; font-size: 14px; }
+
+.iconBtn {
+  display: flex;
+  align-items: center;
+  background: #f5f0ea;
+  border: none;
+  border-radius: 8px;
+  padding: 8px;
+  cursor: pointer;
+  color: #473C33;
+  text-decoration: none;
+  transition: background 0.15s;
+}
+
+.iconBtn:hover { background: #ede7de; }
+.iconBtn.danger:hover { background: #fff0f0; color: #e55; }
+
+/* Confirm dialog */
+.overlay {
+  position: fixed; inset: 0;
+  background: rgba(71,60,51,0.4);
+  display: flex; align-items: center; justify-content: center;
+  z-index: 200;
+  padding: 16px;
+}
+
+.dialog {
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px;
+  max-width: 360px;
+  width: 100%;
+}
+
+.dialog h3 { margin: 0 0 8px; color: #473C33; font-size: 18px; }
+.dialog p { margin: 0 0 20px; color: #666; font-size: 14px; line-height: 1.5; }
+
+.dialogBtns { display: flex; gap: 10px; justify-content: flex-end; }
+
+.cancelBtn {
+  background: #f5f0ea;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #473C33;
+}
+
+.deleteBtn {
+  background: #FDA769;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #fff;
+}
+
+@media (min-width: 768px) {
+  .main { padding-left: 96px; }
+}

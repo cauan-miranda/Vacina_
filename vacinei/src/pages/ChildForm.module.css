@@ -1,0 +1,95 @@
+.page { min-height: 100vh; background: #faf7f4; }
+
+.main {
+  padding: 76px 16px 40px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.form {
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  border: 1.5px solid #f0ebe4;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #473C33;
+}
+
+.form input, .form select {
+  border: 1.5px solid #e8e0d6;
+  border-radius: 10px;
+  padding: 11px 12px;
+  font-size: 14px;
+  color: #473C33;
+  background: #fff;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.form input:focus, .form select:focus { border-color: #FDA769; }
+
+.inputError { border-color: #FDA769 !important; }
+
+.error { font-size: 12px; color: #e05a00; font-weight: 500; }
+
+.groupLabel {
+  font-size: 13px;
+  font-weight: 600;
+  color: #473C33;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.radioGroup {
+  display: flex;
+  gap: 10px;
+}
+
+.radioCard {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1.5px solid #e8e0d6;
+  border-radius: 10px;
+  padding: 12px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  color: #473C33;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.radioCard input { display: none; }
+.radioCard:hover { border-color: #FDA769; }
+.radioActive { border-color: #FDA769; background: #fff8f4; color: #FDA769; }
+
+.submitBtn {
+  background: #FDA769;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s;
+  margin-top: 4px;
+}
+
+.submitBtn:hover { background: #e8924e; }
+
+@media (min-width: 768px) {
+  .main { padding-left: 96px; }
+}
